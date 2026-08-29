@@ -1,28 +1,28 @@
 class Ghpr < Formula
   desc "Manage GitHub pull requests from a multi-select terminal UI"
   homepage "https://github.com/mpepping/ghpr"
-  version "1.1.0"
+  version "1.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mpepping/ghpr/releases/download/v1.1.0/ghpr-darwin-arm64.tar.gz"
-      sha256 "980de63edca58fa548158210d8ab611c8eb6c92f8776538b4aaf466ae66c8edc"
+      url "https://github.com/mpepping/ghpr/releases/download/v1.2.0/ghpr-darwin-arm64.tar.gz"
+      sha256 "2b9255deb831e2446831d7428ce762f5d50cc9f84e31e8980994f3e8ddd06057"
     end
     on_intel do
-      url "https://github.com/mpepping/ghpr/releases/download/v1.1.0/ghpr-darwin-amd64.tar.gz"
-      sha256 "32f0ca9edeeb6e5f89a9b50d0653fc953ae9a0f93a2cadf8950c7d2331067add"
+      url "https://github.com/mpepping/ghpr/releases/download/v1.2.0/ghpr-darwin-amd64.tar.gz"
+      sha256 "40913b69b5235cc2b33950d63eeaf206392b1459bb1f2b59e61dc200739ecf6b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mpepping/ghpr/releases/download/v1.1.0/ghpr-linux-arm64.tar.gz"
-      sha256 "f3c289d1dbfa4ea29a070a257ab9f91d8015c0f4e5a7544c7df81aca979fac7b"
+      url "https://github.com/mpepping/ghpr/releases/download/v1.2.0/ghpr-linux-arm64.tar.gz"
+      sha256 "9bba7cbaa98e3e3e9dc8894c15006f936e344beba7d925b8b16e03b29c2f10a7"
     end
     on_intel do
-      url "https://github.com/mpepping/ghpr/releases/download/v1.1.0/ghpr-linux-amd64.tar.gz"
-      sha256 "53113c58704f47d9fe864471dbd321372b4007a77c3b2c8292c92b078de07b7a"
+      url "https://github.com/mpepping/ghpr/releases/download/v1.2.0/ghpr-linux-amd64.tar.gz"
+      sha256 "57deed334267544ba65ca6e4a4b35e1e53098c285dda4ffbd892e4be55de1be2"
     end
   end
 
